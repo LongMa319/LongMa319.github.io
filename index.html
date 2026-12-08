@@ -1,507 +1,500 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
-
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Long Ma, Ph.D. | The Chinese University of Hong Kong</title>
+  <meta name="description" content="Academic homepage of Dr. Long Ma, Postdoctoral Research Fellow at CUHK. Research in efficient neural networks, optimization-inspired learning, visual perception under adverse conditions, and medical image analysis." />
 
-    <!-- 让网页在手机端也能正常缩放 -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 
-    <title>Long Ma's Homepage</title>
+  <!-- Editorial Typography: Newsreader + Plus Jakarta Sans + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-E483H1MSDV"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
+  <link rel="stylesheet" href="styles.css?v=20261208" />
 
-        gtag('config', 'G-E483H1MSDV');
-    </script>
-
-    <!-- 引入CSS -->
-    <link rel="stylesheet" href="style.css">
-
+  <!-- Google Analytics (preserved from existing site) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E483H1MSDV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-E483H1MSDV');
+  </script>
 </head>
+<body id="top">
 
-<body>
+  <!-- Sticky Warm Ivory Top Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-mark" href="#home" data-tab-target="home" title="Home">
+        <span>maxj1428</span>
+        <span class="brand-sub">@wechat</span>
+      </a>
 
-    <!-- 上半部分：个人信息 -->
-    <section class="hero">
-        <div class="profile">
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      </button>
 
-            <!-- 
-            个人照片：
-            1. 把照片命名为 photo.jpg
-            2. 和 index.html 放在同一个文件夹
-            -->
-            <img src="images/photo.jpg" alt="Profile Photo">
+      <nav id="site-nav" class="site-nav" role="tablist" aria-label="Primary navigation">
+        <a class="nav-link active" href="#home" role="tab" aria-selected="true" data-tab-target="home">Home</a>
+        <a class="nav-link" href="#publications" role="tab" aria-selected="false" data-tab-target="publications">Publications</a>
+        <!-- <a class="nav-link" href="#experience" role="tab" aria-selected="false" data-tab-target="experience">Experiences</a> -->
+        <a class="nav-link" href="#honors" role="tab" aria-selected="false" data-tab-target="honors">Honors</a>
+        <a class="nav-link" href="#services" role="tab" aria-selected="false" data-tab-target="services">Services</a>
+      </nav>
+    </div>
+  </header>
 
-            <div class="profile-info">
-                <!-- 姓名 -->
-                <h1>Long Ma</h1>
+  <main>
+    <!-- Tab 1 (Default): Home (Bio + Metrics + Research Interests + Recent News) -->
+    <div id="tab-home" class="tab-panel active" role="tabpanel" data-tab="home">
+      <!-- Hero / About Section -->
+      <section id="about" class="hero-section">
+      <div class="container">
+        <div class="hero-top">
+          <div class="hero-intro">
+            <h1 class="hero-name">Long Ma<span class="hero-degree">Ph.D.</span></h1>
+            <p class="hero-affiliation">
+              Department of Computer Science and Engineering, The Chinese University of Hong Kong
+            </p>
+            <p class="hero-bio">
+              I am currently a Postdoctoral Research Fellow at CUHK, working with
+              <a href="https://www.cse.cuhk.edu.hk/people/faculty/pheng-ann-heng/" target="_blank" rel="noopener noreferrer">Prof. Pheng-Ann Heng</a>.
+              Previously, I served as an Assistant Researcher at Dalian University of Technology (DLUT), where I also earned my Ph.D. in Software Engineering.
+            </p>
 
-                <!-- 邮箱、职称、地点 -->
-                <div class="meta-line1">
-                    <span><i>Postdoctoral Research Fellow | The Chinese University of Hong Kong</i></span>
-                </div>
+            <div class="hero-links">
+              <div class="email-group">
+                <a class="email-main" href="mailto:malone94319@gmail.com">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                  <span>malone94319@gmail.com</span>
+                </a>
+                <button type="button" id="copy-email-btn" class="email-copy-btn" aria-label="Copy email address">Copy</button>
+              </div>
 
-                <!-- 个人说明 -->
-                <div class="intro">
-                    <p>I am currently a Postdoctoral Research Fellow at CUHK, working with <a
-                            href="https://www.cse.cuhk.edu.hk/people/faculty/pheng-ann-heng/" target="_blank"
-                            class="scholar-link">Prof. Pheng-Ann Heng</a>. My
-                        research focuses on visual perception under adverse conditions, with a current interest in
-                        bilevel optimization-based learning paradigms for vision tasks.</p>
-                </div>
+              <a class="icon-pill" href="https://scholar.google.com/citations?user=QeCRo9sAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                </svg>
+                <span>Google Scholar</span>
+              </a>
 
-                <div class="meta-line2">
-                    <a href="mailto:malone94319@gmail.com" class="email-link">
-                        ✉️ malone94319@gmail.com
-                    </a>
-                    <a href="https://scholar.google.com.pr/citations?hl=zh-CN&pli=1&user=QeCRo9sAAAAJ" target="_blank"
-                        class="scholar-link">
-                        🎓 Google Scholar
-                    </a>
-                    <a href="Long Ma's CV.pdf" target="_blank" class="scholar-link">
-                        💼 CV
-                    </a>
-                </div>
+              <a class="icon-pill" href="Long_Ma_CV.pdf" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="16" y1="13" x2="8" y2="13" />
+                  <line x1="16" y1="17" x2="8" y2="17" />
+                </svg>
+                <span>Curriculum Vitae</span>
+              </a>
             </div>
+          </div>
+
+          <figure class="portrait-frame" style="margin: 0;">
+            <img class="portrait-img" src="images/photo.jpg" alt="Portrait of Dr. Long Ma" />
+          </figure>
         </div>
+
+        <!-- Quiet Academic Impact Summary Strip -->
+        <div class="metrics-strip" aria-label="Research impact summary">
+          <div class="metric-cell">
+            <div class="metric-value">50+</div>
+            <div class="metric-label">Publications</div>
+            <div class="metric-sub">16 first / corresponding</div>
+          </div>
+          <a class="metric-cell metric-link" id="scholar-metric-cell" href="https://scholar.google.com/citations?user=QeCRo9sAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" title="Auto-synced with Google Scholar">
+            <div class="metric-value" id="scholar-citations">7,500+</div>
+            <div class="metric-label">Scholar Citations</div>
+            <div class="metric-sub" id="scholar-hindex">h-index of 30</div>
+          </a>
+          <div class="metric-cell">
+            <div class="metric-value">4</div>
+            <div class="metric-label">ESI Highly Cited Papers</div>
+            <div class="metric-sub">Including 1 first-author TPAMI</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-value">Top 2%</div>
+            <div class="metric-label">World's Scientists</div>
+            <div class="metric-sub">Stanford &amp; Elsevier (2025, 2026)</div>
+          </div>
+        </div>
+
+        <!-- Frameless Editorial Research Interests Line -->
+        <div class="interests-line" aria-label="Research interests">
+          <span class="interests-label">Research Interests</span>
+          <p class="interests-summary">
+            Efficient neural networks and optimization-inspired learning for visual perception under adverse conditions.
+          </p>
+        </div>
+      </div>
     </section>
 
-    <!-- 标签栏 -->
-    <nav class="tabs-sticky">
-        <div class="tabs">
-            <button class="tab-button" onclick="openTab(event, 'news')">News</button>
-            <button class="tab-button active" onclick="openTab(event, 'publications')">Selected Publications</button>
-            <button class="tab-button" onclick="openTab(event, 'services')">Services</button>
-            <button class="tab-button" onclick="openTab(event, 'honors')">Awards and Honors</button>
-            <!-- <button class="tab-button" onclick="openTab(event, 'experience')">Experience</button> -->
+      <!-- News Section (inside About default tab) -->
+      <section id="news" class="content-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Recent News</h2>
         </div>
-    </nav>
 
-    <!-- 下半部分：标签内容 -->
-    <main class="main">
-        <div class="content-card">
+        <div class="news-card">
+          <div id="news-scroll" class="news-scroll">
+            <ul class="news-list">
+              <li class="news-row">
+                <span class="news-date">Nov 2026</span>
+                <span class="news-text">
+                  <span class="news-tag">Award</span>
+                  Honored with the <strong>ACM Multimedia 2026 Best Paper Award</strong>.
+                </span>
+              </li>
+              <li class="news-row">
+                <span class="news-date">Oct 2026</span>
+                <span class="news-text">
+                  Recognized among the <strong>World's Top 2% Scientists</strong> (Stanford University and Elsevier).
+                </span>
+              </li>
+              <li class="news-row">
+                <span class="news-date">Aug 2026</span>
+                <span class="news-text">
+                  Invited to serve as a <strong>Senior Program Committee (SPC)</strong> member for <strong>AAAI 2027</strong>.
+                </span>
+              </li>
+              <li class="news-row">
+                <span class="news-date">Jun 2026</span>
+                <span class="news-text">
+                  <span class="news-tag">Award</span>
+                  Honored with the <strong>CVPR 2026 Compute Transparency Champion Award</strong> (Corresponding Author).
+                </span>
+              </li>
+              <li class="news-row">
+                <span class="news-date">Jun 2026</span>
+                <span class="news-text">
+                  Joined the Department of Computer Science and Engineering at <strong>CUHK</strong> as a Postdoctoral Research Fellow.
+                </span>
+              </li>
+              <li class="news-row news-extra" hidden>
+                <span class="news-date">Apr 2026</span>
+                <span class="news-text">
+                  One paper accepted by <strong>Science China Information Sciences</strong>.
+                </span>
+              </li>
+              <li class="news-row news-extra" hidden>
+                <span class="news-date">Mar 2026</span>
+                <span class="news-text">
+                  One paper accepted by <strong>IEEE TIP</strong>.
+                </span>
+              </li>
+              <li class="news-row news-extra" hidden>
+                <span class="news-date">Feb 2026</span>
+                <span class="news-text">
+                  Two papers accepted by <strong>CVPR 2026</strong> and one paper accepted by <strong>Pattern Recognition</strong>.
+                </span>
+              </li>
+              <li class="news-row news-extra" hidden>
+                <span class="news-date">Jul 2025</span>
+                <span class="news-text">
+                  <span class="news-tag">Award</span>
+                  Received the <strong>ICML 2025 Outstanding Reviewer Award</strong>.
+                </span>
+              </li>
+              <li class="news-row news-extra" hidden>
+                <span class="news-date">Jun 2025</span>
+                <span class="news-text">
+                  One paper accepted by <strong>IEEE TPAMI</strong>.
+                </span>
+              </li>
+            </ul>
+          </div>
 
-            <!-- News 标签内容 -->
-            <div id="news" class="tab-content">
-                <!-- <div class="timeline">
-
-                    <div class="year-row">
-                        <div class="year">2026</div>
-                        <div class="month-list">
-                            <div class="news-item">
-                                <div class="news-date">April</div>
-                                <p>One paper accepted by SCIS.</p>
-                            </div>
-                            <div class="news-item">
-                                <div class="news-date">March</div>
-                                <p>One paper accepted by IEEE TIP.</p>
-                            </div>
-                            <div class="news-item">
-                                <div class="news-date">February</div>
-                                <p>Two papers accepted by CVPR and one paper accepted by Pattern Recognition.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="year-row">
-                        <div class="year">2025</div>
-                        <div class="month-list">
-                            <div class="news-item">
-                                <div class="news-date">June</div>
-                                <p>One paper accepted by IEEE TPAMI.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                </div> -->
-
-                <div class="card">
-                    <p><span class="p-date-button">Apr. 2026</span>&nbsp; One paper accepted by SCIS.</p>
-                </div>
-                <div class="card">
-                    <p><span class="p-date-button">Mar. 2026</span>&nbsp; One paper accepted by IEEE TIP.</p>
-                </div>
-                <div class="card">
-                    <p><span class="p-date-button">Feb. 2026</span>&nbsp; Two papers accepted by CVPR and one paper
-                        accepted by Pattern Recognition.</p>
-                </div>
-                <div class="card">
-                    <p><span class="p-date-button">Jun. 2025</span>&nbsp; One paper accepted by IEEE TPAMI.</p>
-                </div>
-            </div>
-
-            <!-- Publications 标签内容 -->
-            <div id="publications" class="tab-content active">
-                <!-- <p class="small-note">
-                    † Corresponding Author
-                </p> -->
-
-                <div class="publication">
-                    <img src="images/paper-CVPR2026.png" alt="Publication Image">
-                    <div class="publication-info">
-                        <h3>BiPA: Bilevel Prompt Adaptation for Underwater Instance Segmentation</h3>
-                        <p><strong>Long Ma</strong>, Haoze Zheng, Yuhang Mao, Jinyuan Liu, Chengpei Xu, Xinwei Xue, Yi
-                            Wang, Xiangjian He, Weimin Wang</p>
-                        <p><i>CVPR 2026</i></p>
-                        <p>
-                            <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Ma_BiPA_Bilevel_Prompt_Adaptation_for_Underwater_Instance_Segmentation_CVPR_2026_paper.pdf"
-                                class="pdf-button" target="_blank">PDF</a>
-                            &nbsp;|&nbsp;
-                            <a href="https://openaccess.thecvf.com/content/CVPR2026/supplemental/Ma_BiPA_Bilevel_Prompt_CVPR_2026_supplemental.pdf"
-                                class="pdf-button" target="_blank">SUPP</a>
-                            &nbsp;|&nbsp;
-                            <a href="https://github.com/ZeAstra/BiPA" class="pdf-button" target="_blank">CODE</a>
-                        </p>
-                    </div>
-                </div>
-
-                <div class="publication">
-                    <img src="images/paper-CVPR2026-1.png" alt="Publication Image">
-                    <div class="publication-info">
-                        <h3>Benchmarking Endoscopic Surgical Image Restoration and Beyond</h3>
-                        <p>Jialun Pei, Diandian Guo, Donghui Yang, Zhixi Li, Yuxin Feng, <strong>Long
-                                Ma<sup>†</sup></strong>, Bo
-                            Du, Pheng-Ann Heng</p>
-                        <p><i>CVPR 2026</i></p>
-                        <p>
-                            <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Pei_Benchmarking_Endoscopic_Surgical_Image_Restoration_and_Beyond_CVPR_2026_paper.pdf"
-                                class="pdf-button" target="_blank">PDF</a>
-                            &nbsp;|&nbsp;
-                            <a href="https://openaccess.thecvf.com/content/CVPR2026/supplemental/Pei_Benchmarking_Endoscopic_Surgical_CVPR_2026_supplemental.pdf"
-                                class="pdf-button" target="_blank">SUPP</a>
-                            &nbsp;|&nbsp;
-                            <a href="https://github.com/PJLallen/Surgical-Image-Restoration" class="pdf-button"
-                                target="_blank">CODE</a>
-                        </p>
-                    </div>
-                </div>
-
-                <div class="publication">
-                    <img src="images/paper-SCIS2026.png" alt="Publication Image">
-                    <div class="publication-info">
-                        <h3>Practical Exposure Correction via Compensation</h3>
-                        <p><strong>Long Ma</strong>, Nan An, Jinyuan Liu, Xin Fan, Zhongxuan Luo, Deyu Meng, Risheng
-                            Liu</p>
-                        <p><i>Science China Information Science 2026 (JCR-Q1, IF: 8.1)</i></p>
-                        <p>
-                            <a href="https://www.sciengine.com/doi/pdf/B70958DD590C4340818FB2DDDE720C2F"
-                                class="pdf-button" target="_blank">PDF</a>
-                            &nbsp;|&nbsp;
-                            <a href="https://github.com/vis-opt-group/PEC" class="pdf-button" target="_blank">CODE</a>
-                        </p>
-                    </div>
-                </div>
-
-                <div class="publication">
-                    <img src="images/paper-TIP2026.png" alt="Publication Image">
-                    <div class="publication-info">
-                        <h3>Enhancing Underwater Images via Resonant Fusion</h3>
-                        <p>Xinwei Xue, Zimeng Xu, Kaixin Wang, Jincheng Yuan, Jingchun Zhou, Chengpei Xu, Xiaoke Shang,
-                            <strong>Long Ma<sup>†</sup></strong>, Weimin Wang
-                        </p>
-                        <p><i>IEEE TIP 2026 (JCR-Q1, IF: 15.3)</i></p>
-                        <p>
-                            <a href="https://ieeexplore.ieee.org/abstract/document/11433528?casa_token=wt6FuCjZU_4AAAAA:cQHP-wdm3c--t8b_Ap_YqtuAg_m1c3b1NyFH-eNCmAjwSfYyih44QaoaX1YFIGSy5ViRtn_i"
-                                class="pdf-button" target="_blank">PDF</a>
-                            &nbsp;|&nbsp;
-                            <a href="https://github.com/CircleQa/ReFu-main" class="pdf-button" target="_blank">CODE</a>
-                        </p>
-                    </div>
-                </div>
-
-                <div class="publication">
-                    <img src="images/paper-PR2026.png" alt="Publication Image">
-                    <div class="publication-info">
-                        <h3>SWG-Fusion: Soft Weather-guided Multimodal Fusion with VLM-assistance for BEV Object
-                            Detection under Harsh Weather</h3>
-                        <p>Weimin Wang, Ruifeng Nie, Yingchi Liu, <strong>Long Ma<sup>†</sup></strong>, Chengpei Xu, Qi
-                            Jia, Yu
-                            Liu, Na Lei </p>
-                        <p><i>Pattern Recognition 2026, 178: 113398 (JCR-Q1, IF: 9.1)</i></p>
-                        <p>
-                            <a href="https://pdf.sciencedirectassets.com/272206/1-s2.0-S0031320326X20039/1-s2.0-S0031320326003638/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEDsaCXVzLWVhc3QtMSJHMEUCICxUxNNbzu%2BC6Z8QdzLgbLy7Da78wFYHI1WFvnei4vJQAiEA817TeWE06qqR6ZZqkoHQ0QC5WWaevAab4dsnFPM4T6oqswUIBBAFGgwwNTkwMDM1NDY4NjUiDHHpt9Zth0wa0N2yGiqQBQXSOyYIW5FBPFlVRJ2B83VGgZv%2F4IbCQ8xh87Ubfl8MNTEEf63c%2FgGpTG7ltigNZBIb88N59NuAjqbZXCxcQqAaM0D54cBmZ%2FvMs5cboBMorRCU%2Bed62O3u7hP%2BtOG8s%2FUXHLEZULcD1pzbvV%2FBt9e4%2FrPIuCcoVOqk4hNr1GrDtDKl%2FVpbUheNGW%2Ff%2FXmpD604xft3GiUc5kk5JCU9haBNzc5fJk1%2BqK84Ks1UwOoSno%2FIN1uIS16wOMMvxoyEZkicke2B7wi04qpdAPkJvPGI8Kyzxiys44IG7FXIuPgIo6vK3AyQLQq8jFrzytqlfOsD02I3RpBCdef9NKHvrhJmN25YR%2Be92mZjN0eftisfhf%2FA5T1lcfDZV6VJfR5AbQOUa0Voa7E3dR4rm637OFUOJ6PT6E2o1p4q0FUrcAjEtbB6SVf7zvPxVrlj3v5hk3zKA1HaWEy7aVaUiJ1Ql9zXlZUbSG0DACviTZoOeFxD4eSofZYXqJZoovg7Iw2Ytr4sO4K3pqA3rmwOAI1JsTRq3OWaH%2BNcsJgVduqboGyKEYAip84FTqXJORy0v%2FnC3X4dwF4OPMEOtddC3CBUEzsGeGHeslEhsmy2TqEJBzTCTX6JiVuY1kRi%2BkMM4%2BKk6s8lqcLb6DxHn53HxRNzsRYVSTouAKQy4k3x3bEZtqeDvdnKKjAjxBRhkqOkT9qvmJqkgPVEaXmDydI0IqZf25PH57LADHrQ64V06vX%2Fxvf84CIt9ZJyqDaF3rKSDMQ48qf57ttd4Bnfcu37o%2BSkKIB3Y6EUE4LD4rzvQBKdS9N1wrNZGh1EAWT4nlsorAo1w4JPtlyyvTC8Ap8Kdf8WwMzwGjsjgPbRYs2LeP3bLyHaMJ3MnNIGOrEBVVBCMT7NYLiadwbfaPQ5L9e3JaF6zXA7EpXX1yADAZ1GjU4WG1oQXyI9Bq1vFlmNI4VnPuzt4O4XFF8RK6o77Cs8zJ%2BIo%2BP3Sj%2BuRrXeyh98YBs%2FPtAe4%2FBsP6%2FKkFvI4CrY3kNMPQ7us8E4gWD4Nmq2BA4A9H6R0x61d%2BrL8pZpNG1ZvSArRdSjkQ5FDetoQGPK3sxsADFhYTxRo94BYX%2FwSMBP2GFOISIYktRj%2F5Gm&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20260703T040833Z&X-Amz-SignedHeaders=host&X-Amz-Expires=299&X-Amz-Credential=ASIAQ3PHCVTYZLTJJNNC%2F20260703%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=108ae6405a9a715d8ce7cbf6db49891609ef9e7b64c4b98017ba5661d096cfec&hash=e304250239ae5f5fa3b30b5485c05cb4301ac313fdaeac4d542fcb7c9130f462&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S0031320326003638&tid=spdf-66285955-1a62-452c-a42f-8e65ac5391a3&sid=ac27a9ee81c3b949323ab953edb2ecd8a1bagxrqa&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=131700535b545e525b57&rr=a1530799cc9d0432&cc=us"
-                                class="pdf-button" target="_blank">PDF</a>
-                            &nbsp;|&nbsp;
-                            <a href="https://github.com/dut-mdmu/SWG-Fusion" class="pdf-button" target="_blank">CODE</a>
-                        </p>
-                    </div>
-                </div>
-
-                <div class="publication">
-                    <img src="images/paper-TPAMI2025.png" alt="Publication Image">
-                    <div class="publication-info">
-                        <h3>Learning with Self-Calibrator for Fast and Robust Low-Light Image Enhancement</h3>
-                        <p><strong>Long Ma</strong>, Tengyu Ma, Chengpei Xu, Jinyuan Liu, Xin Fan, Zhongxuan Luo,
-                            Risheng Liu</p>
-                        <p><i>IEEE TPAMI 2025, 47(10): 9095-9112 (JCR-Q1, IF: 20.4)</i></p>
-                        <p>
-                            <a href="https://ieeexplore.ieee.org/abstract/document/11072373?casa_token=ElvsC6k0hckAAAAA:tkRm9iJnZjNHRm6KWbpiLEYzBIqwq4Y_ytGGhiSzHjtozwpc5HP2jxO1B-ibe2znGK0u64pr"
-                                class="pdf-button" target="_blank">PDF</a>
-                            &nbsp;|&nbsp;
-                            <a href="https://github.com/vis-opt-group/SCI" class="pdf-button" target="_blank">CODE</a>
-                        </p>
-                    </div>
-                </div>
-
-                <div class="publication">
-                    <img src="images/paper-IJCV2025.png" alt="Publication Image">
-                    <div class="publication-info">
-                        <h3>Bilevel Fast Scene Adaptation for Low-Light Image Enhancement</h3>
-                        <p><strong>Long Ma</strong>, Dian Jin, Nan An, Jinyuan Liu, Xin Fan, Zhongxuan Luo, Risheng Liu
-                        </p>
-                        <p><i>IJCV 2025, 133: 8234-8252 (JCR-Q1, IF: 10.3)</i></p>
-                        <p>
-                            <a href="https://link.springer.com/article/10.1007/s11263-023-01900-z" class="pdf-button"
-                                target="_blank">PDF</a>
-                            &nbsp;|&nbsp;
-                            <!-- <a href="" class="pdf-button" target="_blank">SUPP</a>
-                            &nbsp;-->
-                            <a href="https://github.com/vis-opt-group/BL" class="pdf-button" target="_blank">CODE</a>
-                        </p>
-                    </div>
-                </div>
-
-                <div class="publication">
-                    <img src="images/paper-CVPR2025.png" alt="Publication Image">
-                    <div class="publication-info">
-                        <h3>CoA: Towards Real Image Dehazing via Compression-and-Adaptation</h3>
-                        <p><strong>Long Ma</strong>, Yuxin Feng, Yan Zhang, Jinyuan Liu, Weimin Wang, Guang-Yong Chen,
-                            Chengpei Xu, Zhuo Su</p>
-                        <p><i>CVPR 2025: 11197-11206</i></p>
-                        <p>
-                            <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Ma_CoA_Towards_Real_Image_Dehazing_via_Compression-and-Adaptation_CVPR_2025_paper.pdf"
-                                class="pdf-button" target="_blank">PDF</a>
-                            &nbsp;|&nbsp;
-                            <a href="https://github.com/fyxnl/COA" class="pdf-button" target="_blank">CODE</a>
-                        </p>
-                    </div>
-                </div>
-
-                <div class="publication">
-                    <img src="images/paper-IF2025.png" alt="Publication Image">
-                    <div class="publication-info">
-                        <h3>Degradation-Decoupled and Semantic-Aggregated Cross-space Fusion for Underwater Image
-                            Enhancement</h3>
-                        <p>Xinwei Xue, Jincheng Yuan, Tengyu Ma, <strong>Long Ma<sup>†</sup></strong>, Yi Wang</p>
-                        <p><i>Information Fusion 2025, 118: 102927 (JCR-Q1, IF: 17.4)</i></p>
-                        <p>
-                            <a href="https://pdf.sciencedirectassets.com/272144/1-s2.0-S1566253525X00026/1-s2.0-S156625352400705X/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEDwaCXVzLWVhc3QtMSJIMEYCIQClJbZWcC9MxhvseIte73teYLbHFEYOIGV4uBSQM5Y7LAIhAJLzeY0MzgCzmDq6Z0e3kgQXFL3l2QuolgXJ5pNdgkKcKrMFCAQQBRoMMDU5MDAzNTQ2ODY1IgzvEY3VmdAiym4G5ZcqkAXeXmNnf41AH%2FBAaOmrTzG3HbKQPqzK2f7v%2B3nFmRAFxxVsLTqr04%2FogxjpeSxAhqVoPceGR5n9L%2FBmb5HwdCNa%2F2EDcsN%2BBG9bZIo369%2B1tyRFMXpUavNZp%2BOBjPas8MIrKOhgcH33%2BjdITl98RWZV3viDAfSe6Mw5GJ8foFwEHQwzAFdKQy2P98fJm5u%2BKidiCFjU2Bst5uI4Mt7mIUwmYn04PMRD0SqrGuMKy6%2Bbt99%2BV7S%2BZfISYXG2X8FdMZVTK1pV7X5n0yKNEdrRL%2B0%2Bgwc87h%2BeMXHNjrRGMBkwaMW9n%2Bg0GmXH3RIJfyjk4cPgHJhnVD4SNurYAVzvh6o5MGKFkQzAoTkoNeYQpA4arJ2FpuAsXWomZK%2BdeJiEGhA62CLnN%2F%2B5HOcLOU3mMPzE6KiZ8xsMtwuvW9aBc6a%2BzDBI3N7bR9N2MyQ4ZlccPM1%2F0nRthvVZDpajwmAp0dzglZ5WCPUuA0gJu6S5Ka84sNUOcLZPQhxsptUAT4P0TBysYDNe262r6s2n2FhOjXn4JryE7uRvKKSiWH7Y22hhpHeFLUb4FHqmJn%2FGXyulXbPQN%2BzwCKQpzIkGo7hgAs9%2BJ2fXI4cXMvXUG6TtYfOqxlkpB4OcE9gjG9LCQpYhhSLc99AOi6Mkxmq4204sNWPNOWL%2Ft3c1ZJbM%2Fg6QaY3O6j0apCReEdhnr7%2FZfIGuYfWooLsfqnb4S5ircQOhjJjI9rT7HiFau2wR3HgycHl2%2BLejN20V0g2x%2F0PFGCVIS3nRWQFvI6ExVhnaEcaL9r0pzGhsfvPk9%2BokXqocjmDrVPl4F2v45mkihGfY5de%2BunZZY%2BRGQoblR2wcbCiuAKG6noG3oMHIbzXFnWmsd9eNRTCy0ZzSBjqwAaohQptVZTcm%2FZj1uRhN6D%2BPgivG%2F7xYucPGgVuy0e9%2BKW1edz4agSa%2FrcAHgYH7bWjQPpgeVsfdLHY%2B5kRDwrHeGuCmqa1iywzkjF3JaIRbJqlcQOTig0wJDYE5doFRfXbOZnb6SAZ4J21oUruU5tYkpTV1OxWlga1l69rLuXSbxmcXLcSf3gvAZ3T%2BYem5R0KbPPNLiqXHdPd8j9ldDQUNK62MEavxBYBz3gkBUma0&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20260703T040711Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTYW6S2MSIX%2F20260703%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=1ba5b3bb5830a2e5eb310543a092602eb08045a6795a6083968d7b8ffabebbaa&hash=a21dab567aabc739767d46fcba4892e1f4b34f9d7c78d801a6284e42e5936712&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S156625352400705X&tid=spdf-c3d48099-7107-4419-abe2-e0dd46ada7cd&sid=ac27a9ee81c3b949323ab953edb2ecd8a1bagxrqa&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=131700535b545e505b56&rr=a1530598491f0432&cc=us&__cf_chl_f_tk=PidO4byJ_hBNDbJAYWgR6pFxg_psFDDubL.tYzfgjTk-1783051633-1.0.1.1-boVbDcEcxr1JARAv1DoygFWKLsxCBzPcXDM4H6M1ITI"
-                                class="pdf-button" target="_blank">PDF</a>
-                        </p>
-                    </div>
-                </div>
-
-                <div class="publication">
-                    <img src="images/paper-ACMMM2024.png" alt="Publication Image">
-                    <div class="publication-info">
-                        <h3>Seeing Text in the Dark: Algorithm and Benchmark</h3>
-                        <p>Chengpei Xu, Hao Fu, <strong>Long Ma<sup>†</sup></strong>, Wenjing Jia, Chengqi Zhang, Feng
-                            Xia, Xiaoyu
-                            Ai, Binghao Li, Wenjie Zhang</p>
-                        <p><i>ACM Multimedia 2024: 2870-2878</i></p>
-                        <p>
-                            <a href="https://dl.acm.org/doi/abs/10.1145/3664647.3680728?__cf_chl_f_tk=Ji8gbtb52RvAYQRCSkhAJMIwFmsL6orVO_.3QJB5DgE-1783050749-1.0.1.1-MCDgno.yrWYYMhdtYjzyHcDIpqgzi9tdZxaya7otAAA"
-                                class="pdf-button" target="_blank">PDF</a>
-                        </p>
-                    </div>
-                </div>
-
-                <div class="publication">
-                    <img src="images/paper-CVPR2022.png" alt="Publication Image">
-                    <div class="publication-info">
-                        <h3>Toward Fast, Flexible, and Robust Low-Light Image Enhancement</h3>
-                        <p><strong>Long Ma</strong>, Tengyu Ma, Risheng Liu, Xin Fan, Zhongxuan Luo</p>
-                        <p><i>CVPR 2022: 5637-5646 (Oral)</i></p>
-                        <p>
-                            <a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Ma_Toward_Fast_Flexible_and_Robust_Low-Light_Image_Enhancement_CVPR_2022_paper.pdf"
-                                class="pdf-button" target="_blank">PDF</a>
-                            &nbsp;|&nbsp;
-                            <a href="https://openaccess.thecvf.com/content/CVPR2022/supplemental/Ma_Toward_Fast_Flexible_CVPR_2022_supplemental.pdf"
-                                class="pdf-button" target="_blank">SUPP</a>
-                            &nbsp;|&nbsp;
-                            <a href="https://github.com/vis-opt-group/SCI" class="pdf-button" target="_blank">CODE</a>
-                        </p>
-                    </div>
-                </div>
-
-                <div class="publication">
-                    <img src="images/paper-TMM2023.png" alt="Publication Image">
-                    <div class="publication-info">
-                        <h3>Low-Light Image Enhancement via Self-Reinforced Retinex Projection Model</h3>
-                        <p><strong>Long Ma</strong>, Risheng Liu, Yiyang Wang, Xin Fan, Zhongxuan Luo</p>
-                        <p><i>IEEE TMM 2022, 25: 3573-3586 (JCR-Q1, IF: 9.9)</i></p>
-                        <p>
-                            <a href="https://ieeexplore.ieee.org/abstract/document/9743313?casa_token=hB43RwBwyFkAAAAA:OKE-nG4GQ6O4v5bxnRef-sVtt82CrdqlH00St1KvSCKucc0oVCUQFos_xJYjR2vkJprXwA6s"
-                                class="pdf-button" target="_blank">PDF</a>
-                        </p>
-                    </div>
-                </div>
-
-                <div class="publication">
-                    <img src="images/paper-ACMMM2022.png" alt="Publication Image">
-                    <div class="publication-info">
-                        <h3>Best of Both Worlds: See and Understand Clearly in the Dark</h3>
-                        <p>Xinwei Xue, Jia He, <strong>Long Ma<sup>†</sup></strong>, Yi Wang, Xin Fan, Risheng Liu</p>
-                        <p><i>ACM Multimedia 2022: 2154-2162</i></p>
-                        <p>
-                            <a href="https://dl.acm.org/doi/abs/10.1145/3503161.3548259" class="pdf-button"
-                                target="_blank">PDF</a>
-                            &nbsp;|&nbsp;
-                            <a href="https://github.com/k914/contrastive-alternative-learning" class="pdf-button"
-                                target="_blank">CODE</a>
-                        </p>
-                    </div>
-                </div>
-
-                <div class="publication">
-                    <img src="images/paper-TNNLS2022.png" alt="Publication Image">
-                    <div class="publication-info">
-                        <h3>Learning Deep Context-Sensitive Decomposition for Low-Light Image Enhancement</h3>
-                        <p><strong>Long Ma</strong>, Risheng Liu, Jiaao Zhang, Xin Fan, Zhongxuan Luo</p>
-                        <p><i>IEEE TNNLS 2021, 33(10): 5666-5680 (JCR-Q1, IF: 9.7)</i></p>
-                        <p>
-                            <a href="https://ieeexplore.ieee.org/abstract/document/9420270?casa_token=Gtof9l2x4OwAAAAA:q7jCOfvbfDVvzY-ZG5Z5Y1ZdBA4KnvOkLnBF1gn9PCl91Lho0uuMJpDKMD5ykNBUH3BpE4NE"
-                                class="pdf-button" target="_blank">PDF</a>
-                            &nbsp;|&nbsp;
-                            <a href="https://github.com/KarelZhang/CSDNet-CSDGAN" class="pdf-button"
-                                target="_blank">CODE</a>
-                        </p>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- Services 标签内容 -->
-            <div id="services" class="tab-content">
-
-                <div class="section-label">Guest Editor</div>
-                <div class="card">
-                    <ul>
-                        <li>Image and Vision Computing.</li>
-                    </ul>
-                </div>
-
-                <div class="section-label2">Program Committee Member</div>
-                <div class="card">
-                    <ul>
-                        <li>CVPR, ICCV, ICML, NeurIPS, ICLR, IJCAI, AAAI, ACM Multimedia, ECCV, etc.</li>
-                    </ul>
-                </div>
-
-                <div class="section-label2">Journal Reviewer</div>
-                <div class="card">
-                    <ul>
-                        <li>IEEE TPAMI, IJCV, IEEE TIP, IEEE TNNLS, IEEE TMM, IEEE TCSVT, IEEE TGRS, etc.</li>
-                    </ul>
-                </div>
-
-                <!-- <div class="card">
-                    <h3>Community and Organization</h3>
-                    <ul>
-                        <li>Organizer, Reading Group on AI Applications and Intelligent Systems, 2024 - Present.</li>
-                        <li>Session Volunteer, Academic Conference Name, 2025.</li>
-                        <li>Member, Research Group / Laboratory / Academic Organization, 2024 - Present.</li>
-                        <li>Coordinator, Internal seminar series on AI product design and human-centered systems, 2024.
-                        </li>
-                    </ul>
-                </div> -->
-            </div>
-
-            <!-- Education & Honors 标签内容 -->
-            <div id="honors" class="tab-content">
-
-                <div class="section-block">
-                    <!-- <div class="section-label">Awards and Honors</div> -->
-
-                    <div class="card">
-                        <p><span class="p-date-button">2026</span> &nbsp;CVPR Compute Transparency Champion Award
-                            (Corresponding Author)</p>
-                    </div>
-
-                    <div class="card">
-                        <p><span class="p-date-button">2025</span> &nbsp;World’s Top 2% Scientists (Stanford University
-                            & Elsevier) (1/1)
-                        </p>
-                    </div>
-
-                    <div class="card">
-                        <p><span class="p-date-button">2025</span> &nbsp;ICML Outstanding Reviewer (1/1)</p>
-                    </div>
-
-                    <div class="card">
-                        <p><span class="p-date-button">2024</span> &nbsp;China Society of Image and Graphics (CSIG)
-                            Doctoral Dissertation Incentive Program
-                            Nomination Award (1/1)</p>
-                    </div>
-
-                    <div class="card">
-                        <p><span class="p-date-button">2023</span> &nbsp;ACM Dalian Doctoral Dissertation Award (1/1)
-                        </p>
-                    </div>
-
-                    <div class="card">
-                        <p><span class="p-date-button">2023</span> &nbsp;The Excellent Paper Award by The Chinese
-                            Journal of Image and Graphics (1/3)</p>
-                    </div>
-
-                    <div class="card">
-                        <p><span class="p-date-button">2023</span> &nbsp;First Prize of Liaoning Natural Science
-                            Academic Achievement Award (3/5)</p>
-                    </div>
-
-                    <div class="card">
-                        <p><span class="p-date-button">2022</span> &nbsp;PRCV Best Poster Award (2/3)</p>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- <div id="experience" class="tab-content">
-
-                <div class="section-block">
-
-                    <div class="section-label">Professional Experience</div>
-
-                    <div class="card">
-                        <h3>05/2026-Present The Chinese University of Hong Kong</h3>
-                        <p>
-                            <span class="p-date-button" target="_blank">2026-Present</span> <strong>The Chinese
-                                University of
-                                HongKong</strong> as Research Fellow in Department of Computer Science and Engineering
-                        </p>
-                    </div>
-
-                    <div class="card">
-                        <h3>05/2023–05/2026 Dalian University of Technology</h3>
-                        <p>Postdoctoral Research Fellow in Software Engineering</p>
-                    </div>
-
-                    <div class="section-label2">Education</div>
-
-                    <div class="card">
-                        <h3>09/2016–03/2023 Dalian University of Technology</h3>
-                        <p>PhD and Master in Software Engineering</p>
-                    </div>
-
-                    <div class="card">
-                        <h3>09/2012–06/2016 Northeast Agricultural University</h3>
-                        <p>Bachelor in Information and Computational Science</p>
-                    </div>
-
-                </div>
-
-            </div> -->
-
+          <div class="news-footer">
+            <button type="button" id="news-more-btn" class="news-more-btn" aria-expanded="false" aria-controls="news-scroll">
+              <span class="news-more-label">More (5 earlier updates)</span>
+              <svg class="news-more-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </button>
+          </div>
         </div>
-    </main>
+      </div>
+      </section>
+    </div>
 
-    <script src="script.js"></script>
+    <!-- Tab 2: Selected Publications (grouped by 2026 / 2025 / 2024 & Earlier) -->
+    <div id="tab-publications" class="tab-panel" role="tabpanel" data-tab="publications" hidden>
+      <section id="publications" class="content-section tab-section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Selected Publications</h2>
+            <div class="section-meta">
+              <sup>&dagger;</sup> Corresponding Author · Click figure to enlarge ·
+              <a href="https://scholar.google.com/citations?user=QeCRo9sAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Full list on Google Scholar &#8599;</a>
+            </div>
+          </div>
 
+          <div id="pub-year-filters" class="pub-year-filters" role="group" aria-label="Filter publications by year"></div>
+
+          <div id="publications-list" class="pub-groups" aria-live="polite"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Experiences tab temporarily hidden (uncomment nav link & block below to restore)
+    <div id="tab-experience" class="tab-panel" role="tabpanel" data-tab="experience" hidden>
+      <section id="experience" class="content-section tab-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Experiences</h2>
+        </div>
+
+        <div class="timeline-list">
+          <div class="timeline-item">
+            <div class="timeline-period">Jun 2026 – Present</div>
+            <div class="timeline-entry">
+              <span class="timeline-role">Postdoctoral Research Fellow</span>, The Chinese University of Hong Kong (CUHK)
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-period">May 2023 – May 2026</div>
+            <div class="timeline-entry">
+              <span class="timeline-role">Assistant Researcher</span>, Dalian University of Technology (DLUT)
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-period">Sep 2016 – Mar 2023</div>
+            <div class="timeline-entry">
+              <span class="timeline-role">M.S. &amp; Ph.D. in Software Engineering</span>, Dalian University of Technology (DLUT)
+            </div>
+          </div>
+        </div>
+      </div>
+      </section>
+    </div>
+    -->
+
+    <!-- Tab 4: Honors & Awards -->
+    <div id="tab-honors" class="tab-panel" role="tabpanel" data-tab="honors" hidden>
+      <section id="honors" class="content-section tab-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Honors &amp; Awards</h2>
+        </div>
+
+        <div class="honors-card">
+          <ul class="honors-list">
+            <li class="honor-row">
+              <span class="honor-year">2026</span>
+              <span class="honor-name">ACM Multimedia Best Paper Award</span>
+            </li>
+            <li class="honor-row">
+              <span class="honor-year">2026</span>
+              <span class="honor-name">CVPR Compute Transparency Champion Award <span class="honor-note">(Corresponding Author)</span></span>
+            </li>
+            <li class="honor-row">
+              <span class="honor-year">2026</span>
+              <span class="honor-name">World's Top 2% Scientists <span class="honor-note">(Stanford University and Elsevier)</span></span>
+            </li>
+            <li class="honor-row">
+              <span class="honor-year">2025</span>
+              <span class="honor-name">ICML Outstanding Reviewer Award</span>
+            </li>
+            <li class="honor-row">
+              <span class="honor-year">2025</span>
+              <span class="honor-name">World's Top 2% Scientists <span class="honor-note">(Stanford University and Elsevier)</span></span>
+            </li>
+            <li class="honor-row">
+              <span class="honor-year">2025</span>
+              <span class="honor-name">《中国图象图形学报》2020–2024 优秀论文</span>
+            </li>
+            <li class="honor-row">
+              <span class="honor-year">2024</span>
+              <span class="honor-name">CSIG Doctoral Dissertation Incentive Program Nomination Award</span>
+            </li>
+            <li class="honor-row">
+              <span class="honor-year">2023</span>
+              <span class="honor-name">ACM Dalian Doctoral Dissertation Award</span>
+            </li>
+            <li class="honor-row">
+              <span class="honor-year">2022</span>
+              <span class="honor-name">PRCV Best Poster Award</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      </section>
+    </div>
+
+    <!-- Tab 5: Academic Services -->
+    <div id="tab-services" class="tab-panel" role="tabpanel" data-tab="services" hidden>
+      <section id="services" class="content-section tab-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Academic Services</h2>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <h3 class="service-role">Guest Editor</h3>
+            <p class="service-detail">
+              Special Issue on <em>Complex Environment Vision</em>
+            </p>
+            <p class="service-sub">
+              Image and Vision Computing · Aug 2026 – Feb 2027
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3 class="service-role">Senior Program Committee</h3>
+            <p class="service-detail">
+              <strong>AAAI 2027</strong>
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3 class="service-role">Program Committee</h3>
+            <p class="service-detail">
+              CVPR, ICCV, ECCV, ICML, NeurIPS, ICLR, IJCAI, AAAI, ACM Multimedia.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3 class="service-role">Journal Reviewer</h3>
+            <p class="service-detail">
+              IEEE TPAMI, IJCV, IEEE TIP, IEEE TNNLS, IEEE TMM, IEEE TCSVT, IEEE TGRS.
+            </p>
+          </div>
+        </div>
+      </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Minimal Editorial Footer (Left: Live Visitor Globe + Stats | Right: 2-line Copyright & Meta) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-analytics">
+        <button type="button" id="globe-open-btn" class="globe-mini-btn" aria-label="Expand interactive visitor globe" title="Click to enlarge visitor globe">
+          <canvas id="visitor-globe-mini" class="globe-mini-canvas" width="136" height="136"></canvas>
+          <span class="globe-mini-badge" aria-hidden="true">
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+
+        <div class="visitor-stats">
+          <div class="visitor-stats-row">
+            <span class="visitor-stat-item">
+              <strong id="busuanzi_value_site_pv">—</strong> Views
+            </span>
+            <span class="visitor-sep" aria-hidden="true">·</span>
+            <span class="visitor-stat-item">
+              <strong id="busuanzi_value_site_uv">—</strong> Visitors
+            </span>
+          </div>
+          <div class="visitor-loc-row">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span id="visitor-location">Global Visitors</span>
+            <span class="visitor-hint">· Click globe to explore</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-meta-right">
+        <div class="footer-copyright">&copy; 2026 Long Ma</div>
+        <div class="footer-updated">Last updated: December 2026</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Enlarged Interactive 3D Visitor Globe Modal -->
+  <div id="globe-modal" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="globe-modal-title">
+    <div class="globe-dialog">
+      <div class="lightbox-header">
+        <div class="lightbox-meta">
+          <div class="lightbox-venue">Live Visitor Map</div>
+          <h3 id="globe-modal-title" class="lightbox-title">Global Visitor Overview · Drag to Rotate</h3>
+        </div>
+        <div class="lightbox-controls">
+          <button type="button" id="globe-modal-close" class="lightbox-btn" aria-label="Close visitor globe" title="Close (Esc)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="globe-modal-body">
+        <div class="globe-stage">
+          <canvas id="visitor-globe-large" class="globe-large-canvas"></canvas>
+        </div>
+        <div class="globe-modal-sidebar">
+          <div class="globe-kpi">
+            <div class="globe-kpi-val" id="modal-site-pv">—</div>
+            <div class="globe-kpi-label">Total Page Views</div>
+          </div>
+          <div class="globe-kpi">
+            <div class="globe-kpi-val" id="modal-site-uv">—</div>
+            <div class="globe-kpi-label">Unique Visitors</div>
+          </div>
+          <div class="globe-kpi">
+            <div class="globe-kpi-val" id="modal-region-count">8+</div>
+            <div class="globe-kpi-label">Active Regions</div>
+          </div>
+          <div class="globe-kpi-loc">
+            <span class="globe-kpi-label">Your Current Location</span>
+            <div class="globe-loc-pill">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span id="modal-visitor-location">Detecting...</span>
+            </div>
+          </div>
+          <div class="globe-legend">
+            <span><i class="legend-dot live"></i> Current Visitor</span>
+            <span><i class="legend-dot hub"></i> Visitor Regions</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal for Enlarging Paper Figures -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <div class="lightbox-meta">
+          <div id="lightbox-venue" class="lightbox-venue"></div>
+          <h3 id="lightbox-title" class="lightbox-title"></h3>
+        </div>
+        <div class="lightbox-controls">
+          <button type="button" id="lightbox-zoom" class="lightbox-btn" aria-label="Toggle zoom" title="Toggle 1.6x Zoom" aria-pressed="false">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+          </button>
+          <button type="button" id="lightbox-prev" class="lightbox-btn" aria-label="Previous figure" title="Previous (Left Arrow)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button type="button" id="lightbox-next" class="lightbox-btn" aria-label="Next figure" title="Next (Right Arrow)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+          <button type="button" id="lightbox-close" class="lightbox-btn" aria-label="Close figure viewer" title="Close (Esc)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <script src="publications.js?v=20261208"></script>
+  <script src="script.js?v=20261208"></script>
+  <script src="globe.js?v=20261208"></script>
 </body>
-
 </html>
